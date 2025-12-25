@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/方案項目/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="WindowsTankGame/WindowsTankGame.csproj" Id="be79327e-550f-4a20-b66a-018bcf1406bc" />
+</Solution>
